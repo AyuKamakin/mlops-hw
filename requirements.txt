@@ -1,5 +1,5 @@
-numpy
-pandas
-scikit-learn
-boto3
-python-dotenv
+numpy==2.4.3
+pandas==2.3.3
+scikit-learn==1.8.0
+boto3==1.44.19
+python-dotenv==1.2.2
