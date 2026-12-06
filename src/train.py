@@ -24,11 +24,6 @@ df = pd.read_csv(s3.get_object(Bucket=os.environ["S3_BUCKET"], Key=os.environ["S
 train_idx, test_idx=next(GroupShuffleSplit(test_size=0.2, random_state=42).split(df, groups=df["listing_id"]))
 train, test=df.iloc[train_idx],df.iloc[test_idx]
 
-lo, hi=train["price"].quantile([0.01, 0.99])
-train=train[train["price"].between(lo, hi)]
-test=test[test["price"].between(lo, hi)]
-print("data", df.shape, "train", train.shape, "test", test.shape)
-
 num_cols=["latitude", "longitude", "accommodates", "bathrooms", "bedrooms", "beds", "minimum_nights"]
 cat_cols=["neighbourhood_cleansed", "property_type", "room_type"]
 
