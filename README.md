@@ -36,3 +36,5 @@ Train обучает модель и сохраняет в model.pkl в volume, 
 curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" -d '{"latitude": 51.51, "longitude": -0.13, "accommodates": 2, "bathrooms": 1, "bedrooms": 1, "beds": 1, "minimum_nights": 2, "neighbourhood_cleansed": "Westminster", "property_type": "Entire rental unit", "room_type": "Entire home/apt"}'
 ```
 Ответ: {"price": 288.02}
+
+Исправленная версия, где тестовая выборка не обрезается: https://github.com/AyuKamakin/mlops-hw/tree/fix/full-test-metrics
