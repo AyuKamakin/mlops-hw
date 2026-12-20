@@ -13,3 +13,4 @@ models/*
 mlruns/
 mlartifacts/
 mlflow.db
+!examples/*.csv
