@@ -3,3 +3,5 @@ jupyter
 matplotlib
 seaborn
 mlflow
+pytest
+httpx
