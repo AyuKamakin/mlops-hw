@@ -2,3 +2,4 @@
 jupyter
 matplotlib
 seaborn
+mlflow
